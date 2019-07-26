@@ -5,7 +5,14 @@ Apprécie !
 
 ## Feature
 #### Lecteur de musique
-La musique sera play, pause, passer à la suivante/précédente
+Un lecteur permettant de gérer la lecture d'un morceau.
+Il s'agit d'une UI à part entière permettant de:
+- Lire la musique
+- Mettre en pause
+- Passer à la piste suivante / précédente
+- Voir la progression de la lecture en cours
+- Activer / Désactiver la lecture en boucle
+- Afficher les informations de piste en cours de lecture (nom, album, artiste, ...)
 
 #### Playlists
 Ajout une musique à playlist "like" quand musique likée, ajout une musique dans playlist crée
