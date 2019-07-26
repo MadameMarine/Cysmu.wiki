@@ -14,17 +14,17 @@ Il s'agit d'une UI à part entière permettant de:
 - Activer / Désactiver la lecture en boucle
 - Afficher les informations de piste en cours de lecture (nom, album, artiste, ...)
 
-#### Playlists
-Ajout une musique à playlist "like" quand musique likée, ajout une musique dans playlist crée
+#### Playlist
+Ce sont des listes personnalisées créées par l'utilisateur.
 
-#### Liste de lecture
-Ensemble des musiques dans la liste de lecture
-Chronomètre : stop la liste de lecture quand le temps est atteint
+Un playlist particulière nommée **Favori** permet de sauvegarde les musiques favorites de l'utilisateur.
 
-#### Modula 
-Nom de la page d'accueil 
-Lorsque musique/playlist/album pin, il sera sur un module de la page d’accueil Madula 
-Le module, pourra être manipulé par l'utilisateur 
+#### Fil de lecture
+C'est une liste contenant l'ensemble des morceaux devant être jouer par le lecteur de musique.
+
+#### Modula
+La page centrale de l'application.
+Il s'agit d'un tableau bord entièrement personnalisable où des items (musique, albums, playlist, ...) peuvent être **pin** par l'utilisateur, ils jouent alors le rôle de raccourci.
 
 
 #### Egaliseur 
