@@ -1,9 +1,8 @@
-# Welcome a zot su Cysmu !
+# Cysmu : Le lecteur qui vous ressemble
 
-Un ti l'application de Musik simple, ek quelques fonctionnalités que zot sa voir juste en dessous
-Apprécie !
+Un lecteur musical complet et léger, entièrement personnalisable qui offre une expérience de navigation et d'écoute unique et innovant.
 
-## Feature
+## Features
 ### Lecteur de musique
 Une interface représentant un lecteur permettant de gérer la lecture d'un morceau. Il affiche des informations sur la piste en cours tels que le titre, l'auteur et l'album.
 
@@ -37,7 +36,7 @@ Ce sont des listes personnalisées créées par l'utilisateur.
 ##### Favori
 Une playlist particulière nommée **Favori** permet de sauvegarder les musiques favorites de l'utilisateur via une icone ❤.
 
-##### Création éclaire
+##### Création éclaire :zap:
 On pourra créer directement une playlist via le menu contextuel de l'ajout d'une piste.
 
 ### File de lecture
@@ -65,13 +64,27 @@ Un **item** peut représenter :
 - Un album
 - Un artiste
 - Une playlist
-- 
+ 
 ##### :warning: Personnalisation 
 L'utilisateur pourra réorganiser son Modula via un système de **Drag and drop** qui s'activera grâce à un **appuie long**. 
 
 ##### :warning: Suppression 
-L'utilisateur pourra supprimer un item de son Modula en appuyant sur une icône :red_cross: qui s'affichera sur un des bords de l'item.
+L'utilisateur pourra supprimer un item de son Modula en appuyant sur une icône :x: qui s'affichera sur un des bords de l'item.
 
-### Ambiance
-Permet à l'utilisateur de varier les saveurs entre plusieurs mode d'écoutes prédéfinis.
-Ces modes résultent d'un paramétrage particulier de filtre ou d'amplificateur de bandes de fréquences sonores.
+##### Réinitialisation
+L'utilisateur pourra réinitialiser son Modula avec la configuration par défaut.
+
+### Divers
+
+##### Ambiance dynamique 
+Permet à l'utilisateur de varier les saveurs entre plusieurs modes d'écoutes prédéfinis.
+Ces modes résultent d'un paramétrage particulier de filtres ou d'amplificateurs de bandes de fréquences sonores.
+Le thème s'adapte à l'ambiance sélectionnée. 
+| Ambiance | Description |
+|--|--|
+| Cozy|  |
+| ...|  |
+| ...|  |
+| ...|  |
+
+
