@@ -4,28 +4,74 @@ Un ti l'application de Musik simple, ek quelques fonctionnalités que zot sa voi
 Apprécie !
 
 ## Feature
-#### Lecteur de musique
-Un lecteur permettant de gérer la lecture d'un morceau.
-Il s'agit d'une UI à part entière permettant de:
-- Lire la musique
-- Mettre en pause
-- Passer à la piste suivante / précédente
-- Voir la progression de la lecture en cours
-- Activer / Désactiver la lecture en boucle
-- Afficher les informations de piste en cours de lecture (nom, album, artiste, ...)
+### Lecteur de musique
+Une interface représentant un lecteur permettant de gérer la lecture d'un morceau. Il affiche des informations sur la piste en cours tels que le titre, l'auteur et l'album.
 
-#### Playlist
+ ##### Lire la musique
+Mettre en marche la musique par l'intermédiaire d'un bouton.
+ ##### Mettre en pause
+Mettre en pause la musique par l'intermédiaire d'un bouton. 
+ ##### Passer à la piste suivante / précédente
+ Permet de passer à la piste suivante / précédente de la file de lecture par l'intermédiaire de boutons **retour arrière** et **piste suivante**.
+ Comportement attendu:
+ - Quand la musique n'est pas lancée, **retour arrière** passe à la piste précédente.
+ - Quand la musique est déjà lancée, **retour arrière** réinitialise la piste en cours.
+ - **Piste suivante** permet de passer à la piste suivante dans tout les cas.
+ 
+ ##### Saut temporel 
+ Un appuie rapide sur le coter droit / gauche de l'écran entraîne un saut de 15 sec vers l'avant / l'arrière de la musique en cours.
+ Cette valeur de 15 sec sera personnalisable par l'utilisateur.
+ 
+ ##### Voir la progression de la lecture en cours
+ Affiche une bar de progression interactive représentant la progression de la lecture.
+  
+ ##### Lecture en boucle
+Permet de lire en boucle une unique piste ou une file de lecture entier par l'intermédiaire d'un bouton qui comporte les états suivants:
+- Désactivé
+- Lecture en boucle (file)
+- Lecture en boucle (piste)
+
+### Playlist
 Ce sont des listes personnalisées créées par l'utilisateur.
 
-Un playlist particulière nommée **Favori** permet de sauvegarde les musiques favorites de l'utilisateur.
+##### Favori
+Une playlist particulière nommée **Favori** permet de sauvegarder les musiques favorites de l'utilisateur via une icone ❤.
 
-#### Fil de lecture
+##### Création éclaire
+On pourra créer directement une playlist via le menu contextuel de l'ajout d'une piste.
+
+### File de lecture
 C'est une liste contenant l'ensemble des morceaux devant être joué par le lecteur de musique.
 
-#### Modula
-La page centrale de l'application.
+##### Après-vous
+Permet d'ajouter une piste tout en haut de la file de lecture.
+
+##### Aléatoire
+Mélange la liste aléatoirement.
+
+##### Swipe to delete
+Permet la suppression rapide d'un élément de la file.
+
+### Modula
+La page centrale et le point d'entrer de l'application.
 Il s'agit d'un tableau bord entièrement personnalisable où des items (musique, albums, playlist, ...) peuvent être **pin** par l'utilisateur, ils jouent alors le rôle de raccourci.
 
-#### Ambiance
+:warning: La partie **personnalisation** et **suppression** feront l'objet d'une étude dans une User Story dédiée.
+
+##### Pin
+Permet d'épingler n'importe quel items sur la page d'accueil par l'intermédiaire d'une icône 📌présent à coter des items.
+Un **item** peut représenter :
+- Une musique
+- Un album
+- Un artiste
+- Une playlist
+- 
+##### :warning: Personnalisation 
+L'utilisateur pourra réorganiser son Modula via un système de **Drag and drop** qui s'activera grâce à un **appuie long**. 
+
+##### :warning: Suppression 
+L'utilisateur pourra supprimer un item de son Modula en appuyant sur une icône :red_cross: qui s'affichera sur un des bords de l'item.
+
+### Ambiance
 Permet à l'utilisateur de varier les saveurs entre plusieurs mode d'écoutes prédéfinis.
-Ces modes résultent d'un parametrage particulier de filtre ou d'amplificateur de bandes de fréquences sonores.
+Ces modes résultent d'un paramétrage particulier de filtre ou d'amplificateur de bandes de fréquences sonores.
