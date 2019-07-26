@@ -20,6 +20,11 @@ Ajout une musique à playlist "like" quand musique likée, ajout une musique dan
 #### Liste de lecture
 Ensemble des musiques dans la liste de lecture
 
-#### Modula
-Nom de la page d'accueil
-Lorsque musique/playlist/album pin, il sera sur un module de la page d’accueil Madula
+#### Modula 
+Nom de la page d'accueil 
+Lorsque musique/playlist/album pin, il sera sur un module de la page d’accueil Madula 
+Le module, pourra être manipulé par l'utilisateur 
+
+
+#### Egaliseur 
+Fonctionnalité permettant de filtrer ou d'amplifier différentes bandes de fréquences composant la musique jouée 
