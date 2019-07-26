@@ -26,6 +26,6 @@ C'est une liste contenant l'ensemble des morceaux devant être joué par le lect
 La page centrale de l'application.
 Il s'agit d'un tableau bord entièrement personnalisable où des items (musique, albums, playlist, ...) peuvent être **pin** par l'utilisateur, ils jouent alors le rôle de raccourci.
 
-
-#### Egaliseur 
-Fonctionnalité permettant de filtrer ou d'amplifier différentes bandes de fréquences composant la musique jouée 
+#### Ambiance
+Permet à l'utilisateur de varier les saveurs entre plusieurs mode d'écoutes prédéfinis.
+Ces modes résultent d'un parametrage particulier de filtre ou d'amplificateur de bandes de fréquences sonores.
