@@ -19,7 +19,7 @@ Ajout une musique à playlist "like" quand musique likée, ajout une musique dan
 
 #### Liste de lecture
 Ensemble des musiques dans la liste de lecture
-Chronomètre : stop la liste de lecture quand le temps est atteind
+Chronomètre : stop la liste de lecture quand le temps est atteint
 
 #### Modula 
 Nom de la page d'accueil 
