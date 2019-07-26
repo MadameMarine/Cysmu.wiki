@@ -20,7 +20,7 @@ Ce sont des listes personnalisées créées par l'utilisateur.
 Un playlist particulière nommée **Favori** permet de sauvegarde les musiques favorites de l'utilisateur.
 
 #### Fil de lecture
-C'est une liste contenant l'ensemble des morceaux devant être jouer par le lecteur de musique.
+C'est une liste contenant l'ensemble des morceaux devant être joué par le lecteur de musique.
 
 #### Modula
 La page centrale de l'application.
