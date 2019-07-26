@@ -13,5 +13,6 @@ Ajout une musique à playlist "like" quand musique likée, ajout une musique dan
 #### Liste de lecture
 Ensemble des musiques dans la liste de lecture
 
-#### Pin
-Lorsque musique/playlist/album pin, il sera sur un module de la page d’accueil 
+#### Modula
+Nom de la page d'accueil
+Lorsque musique/playlist/album pin, il sera sur un module de la page d’accueil Madula
