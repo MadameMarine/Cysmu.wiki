@@ -1,7 +1,14 @@
-Welcome to the MusicPlayer wiki!
+# Welcome a zot su Cysmu !
 
-[How to test your App ?](https://developer.android.com/studio/test)
+Un ti l'application de Musik simple, ek quelques fonctionnalités que zot sa voir juste en dessous
+Apprécie !
 
-[UI Testing - Tuto from Codelabs](https://codelabs.developers.google.com/codelabs/android-training-unit-tests/index.html?index=..%2F..android-training#0)
+## Feature
+#### Lecteur de musique
+La musique sera play, pause, passer à la suivante/précédente
 
-[Espresso for UI testing - Tuto from Android fundamentals 06.1](https://codelabs.developers.google.com/codelabs/android-training-espresso-for-ui-testing/)
+#### Playlists
+Ajout une musique à playlist "like" quand musique likée, ajout une musique dans playlist crée
+
+#### Liste de lecture
+Ensemble des musiques dans la liste de lecture
