@@ -1,1 +1,6 @@
-**Welcome to the Cysmu documentation**, you can find here an exhaustive description of Cysmu and its features.
+**Welcome to the Cysmu documentation**
+
+***
+[Cysmu Features](https://github.com/MadameMarine/Cysmu/wiki)
+
+[Coding Guidelines](https://github.com/MadameMarine/Cysmu/wiki/Coding-Guidelines)
