@@ -54,12 +54,14 @@ The code will have to:
 
 Anything added to the code has to be properly named.
 
-For the sake of  consistency across the app, we will observe the following convention:
-| Element | Convention | Example |
-|--|--|--|
-| Class | Pascal case | `MyClassName` , `MainActivity` |
-| Function | Camel case | `myFunctionName` , `getCancer` |
-| Variable | Camel case | `myVariableName` , `songTitle` |
-| Constant | Uppercase separated by underscore | `MAX_COUNT` , `FILE_KEY` |
+For the sake of  consistency across the app, we will observe the following conventions:
+
+
+|   Element   |            Convention             |            Examples             |
+|    :---:    |              :---:                |             :---:               |
+| Class       | Pascal case                       | `MyClassName` , `MainActivity`  |
+| Function    | Camel case                        | `myFunctionName` , `getCancer`  |
+| Variable    | Camel case                        | `myVariableName` , `songTitle`  |
+| Constant    | Uppercase separated by underscore | `MAX_COUNT` , `FILE_KEY`        |
 
 For an exhaustive explanation about naming convention, see the [Kotlin documentation](https://kotlinlang.org/docs/reference/coding-conventions.html).
