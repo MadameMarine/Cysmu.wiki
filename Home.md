@@ -30,6 +30,19 @@ Permet de lire en boucle une unique piste ou une file de lecture entier par l'in
 - Lecture en boucle (file)
 - Lecture en boucle (piste)
 
+### Mini Lecteur
+Une version plus petite du lecteur permettant d'effectuer des interactions simples lorsque le lecteur de Cysmu est en arrière plan.
+
+Celui ci intervient:
+- Dans la bar de notification lorsqu'une musique se lance
+- En bas de l'écran lorsque l'utilisateur navigue dans l'application 
+- Sur l’écran de verrouillage
+
+Le mini lecteur propose une interface simplifiée avec les informations et interactions minimum:
+- Lancer et mettre en pause la musique
+- Aller à la piste suivante / précédente
+- Voir le titre, l'album et l'artiste du titre en cours de lecture
+
 ### Playlist
 Ce sont des listes personnalisées créées par l'utilisateur.
 
@@ -86,5 +99,4 @@ Le thème s'adapte à l'ambiance sélectionnée.
 | ...|  |
 | ...|  |
 | ...|  |
-
 
